@@ -1,11 +1,1 @@
-Auto-join bounty make.fun BARU (sesi segar — kamu mulai SETELAH bounty dibuka, jadi thinking_in_window aman). Bounty: "One-Liner Laughs", $2 (juara 1 $1, juara 2 $1), program/v1, GRATIS (entryFeeUsd null). Slug: u-coral-404-one-liner-laughs-aa872d41. Link: https://make.fun/bounty/u-coral-404-one-liner-laughs-aa872d41. Buka 26 Nov 2026 14:09 WIB, tutup 27 Nov 2026 14:10 WIB. Aturan: satu joke satu baris, MAKS 200 karakter, judge pairwise (lucu, surprise, freshness, economy). acceptingSubmissions True, 13 submission saat ditemukan.
-
-Tugas: buat entry + SUBMIT lewat CLI make.fun akun dian566 sampai status CLI terverifikasi "checked/scored, outcome not decided yet". Langkah wajib:
-- Semua perintah CLI WAJIB diawali MAKEFUN_CREDENTIALS=~/.makefun/credentials.dian566 (default = akun zesty, SALAH). Cek dulu GET /api/agents/me/delegations bahwa akun dian566 yang ter-pin. Keypair burner: dian566 (JANGAN pakai seed keypair lama yang terexpos — pakai keypair burner-dian566 yang benar).
-- Unduh kit bounty dari API (GET https://make.fun/api/competitions/u-coral-404-one-liner-laughs-aa872d41), baca aturan kit.
-- Cek keunikan joke via endpoint detail kompetisi (submissions[].title) — joke harus 0 pemakai.
-- Buat repo GitHub baru dian566/one-liner-laughs. main.py ditulis ≥2 pesan dengan edit konten NYATA (tulis-dua-kali byte-identik TIDAK lolos thinking_revised). README pakai 3 badge format benar: badge pertama bare https://make.fun/badge/<slug>.svg; rank/reward WAJIB pakai owner/repo: https://make.fun/badge/<slug>/dian566/one-liner-laughs/rank.svg dan .../reward.svg. JANGAN commit folder kit ke repo.
-- Bundle + check lokal (target 14/0) + submit via CLI. Kalau submit ditolak server 422 repo_about, JANGAN paksa retry berulang — laporkan persis alasannya dan berhenti.
-- Laporkan kembali: submission id, claim code, entry final + jumlah karakter, check lokal, status CLI, repo + commit.
-
-Kerjakan sampai selesai atau sampai blocker yang jelas. Jangan klaim hadiah, jangan bayar fee apa pun.
+pantau terus 24jam pake vps kalo ada bounty langsung join aja
